@@ -1,0 +1,32 @@
+# Virtual environments
+venv/
+venv311/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+
+# PyCharm / VSCode settings
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python package directories
+*.egg-info/
+dist/
+build/
+
+# Backup files
+*.bak
+*.swp
+.env
